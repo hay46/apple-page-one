@@ -1,0 +1,71 @@
+.apple-footer {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  padding: 2rem 4rem;
+  font-size: 0.9rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid #d2d2d7;
+  padding-bottom: 1.5rem;
+}
+
+.footer-section {
+  flex: 1 1 180px;
+  margin: 0.5rem;
+}
+
+.footer-section h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section li {
+  margin: 0.3rem 0;
+  color: #555;
+  cursor: pointer;
+}
+
+.footer-section li:hover {
+  color: #000;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1.5rem;
+  color: #86868b;
+  font-size: 0.85rem;
+}
+
+.legal-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.legal-links a {
+  color: #86868b;
+  text-decoration: none;
+}
+
+.legal-links a:hover {
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

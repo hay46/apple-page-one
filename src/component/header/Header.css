@@ -1,0 +1,59 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fixed header */
+.header-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(22, 22, 23, 0.8);
+ 
+  z-index: 1000;
+}
+
+/* Navigation bar */
+.nav-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 48px;
+}
+
+/* Menu list */
+.ul-header {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem;
+  align-items: center;
+}
+
+/* Links */
+.ul-header li a {
+  color: #f5f5f7;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.ul-header li a:hover {
+  color: #2997ff;
+}
+
+/* Apple logo */
+.apple-logo a {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f5f5f7;
+}
+
+/* Prevent page scroll under fixed header */
+body {
+  overflow-x: hidden;
+  margin-top: 48px; /* offsets the fixed header height */
+}
